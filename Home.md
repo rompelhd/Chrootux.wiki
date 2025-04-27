@@ -2,7 +2,7 @@
 
 ## What is Chrootux?  
 **Chrootux** is a lightweight and flexible environment launcher based on Linux chroot.  
-It allows you to easily set up and manage different Linux root filesystems on your device without needing root access (in supported cases) or complex installations.
+It allows you to easily set up and manage different Linux root filesystems on your device with needing root access.
 
 Chrootux is designed to work on various architectures, including **ARMHF**, **ARM64**, and **x86_64**, and can run inside environments like **Termux** on Android or on standard Linux systems.
 
