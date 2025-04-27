@@ -32,7 +32,7 @@ Chrootux is designed to work on various architectures, including **ARMHF**, **AR
 
 ## 🌟 Getting Started
 You can start by downloading the appropriate binary for your architecture, giving it executable permissions, and running it inside your environment.  
-A complete installation guide is available in the ["Installation"](#) section.
+A complete installation guide is available in the ["Automatic-Installation"](#) section.
 
 ---
 
