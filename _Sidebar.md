@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/rompelhd/Chrootux/wiki/Welcome-to-the-introduction)
+* [Welcome to chrootux 😏](https://github.com/rompelhd/Chrootux/wiki)
 
 **Installation methods**
 
